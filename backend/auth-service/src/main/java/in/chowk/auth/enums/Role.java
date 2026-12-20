@@ -1,4 +1,4 @@
-package in.chowk.auth.entity;
+package in.chowk.auth.enums;
 
 public enum Role {
     BUYER,

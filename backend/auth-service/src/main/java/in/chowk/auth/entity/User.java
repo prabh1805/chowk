@@ -1,5 +1,6 @@
 package in.chowk.auth.entity;
 
+import in.chowk.auth.enums.Role;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
